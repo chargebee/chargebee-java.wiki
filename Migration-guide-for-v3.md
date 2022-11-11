@@ -1,5 +1,3 @@
-# v3.x Migration Guide
-* * *
 
 Version 3.x of chargebee-java contains some very sizable breaking changes:
 - All numeric currency fields have been upgraded from 32-bit to 64-bit. 
