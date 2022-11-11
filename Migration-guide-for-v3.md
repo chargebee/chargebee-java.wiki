@@ -46,7 +46,7 @@ With v3.x, the return type has been changed to `Long`:
         }
 ```
 
-## Steps to migrate from v2.x to v3.x
+### Steps to migrate from v2.x to v3.x
 
 1. Identify all the places in your codebase where Chargebee's numeric currency fields are used. Numeric currency fields can be identified by checking their data type in API docs. The data type for such fields is listed as **in cents** in the docs. See the screenshot below. 
 
