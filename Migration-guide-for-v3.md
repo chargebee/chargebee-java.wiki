@@ -48,7 +48,7 @@ With v3.x, the return type has been changed to `Long`:
 
 1. Identify all the places in your codebase where Chargebee's numeric currency fields are used. Numeric currency fields can be identified by checking their data type in API docs. The data type for such fields is listed as **in cents** in the docs. See the screenshot below. 
 
-[[https://github.com/chargebee/chargebee-java/blob/high-value-currency/images/docs.png|alt=img.png]]
+[[https://github.com/chargebee/chargebee-java/blob/master/images/docs.png|alt=img.png]]
 
 
 2. Change the data type for all those fields from `int` to `long`.
