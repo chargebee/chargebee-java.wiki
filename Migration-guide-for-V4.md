@@ -1,5 +1,3 @@
-# Migration Guide
-
 This guide helps you upgrade between different versions of the Chargebee Java SDK.
 
 ## Migrating to v4 SDK
